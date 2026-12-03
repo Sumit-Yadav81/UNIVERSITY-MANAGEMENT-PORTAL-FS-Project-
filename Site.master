@@ -1,0 +1,28 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Site.master.cs" Inherits="SiteMaster" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>University Management Portal</title>
+    <link href="~/Styles/site.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="header">
+            <div class="brand">University Management Portal</div>
+            <div class="nav">
+                <asp:HyperLink ID="lnkDash" runat="server" NavigateUrl="~/Dashboard.aspx">Dashboard</asp:HyperLink>
+                <asp:HyperLink ID="lnkStudents" runat="server" NavigateUrl="~/Students.aspx">Students</asp:HyperLink>
+                <asp:HyperLink ID="lnkAtt" runat="server" NavigateUrl="~/Attendance.aspx">Attendance</asp:HyperLink>
+                <asp:HyperLink ID="lnkRes" runat="server" NavigateUrl="~/Results.aspx">Results</asp:HyperLink>
+                <asp:HyperLink ID="lnkNotices" runat="server" NavigateUrl="~/Notices.aspx">Notices</asp:HyperLink>
+                <asp:HyperLink ID="lnkLogin" runat="server" NavigateUrl="~/Login.aspx">Login</asp:HyperLink>
+                <asp:HyperLink ID="lnkLogout" runat="server" NavigateUrl="~/Logout.aspx">Logout</asp:HyperLink>
+                <asp:Label ID="lblUser" runat="server" CssClass="who"></asp:Label>
+            </div>
+        </div>
+        <div class="container">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+    </form>
+</body>
+</html>
